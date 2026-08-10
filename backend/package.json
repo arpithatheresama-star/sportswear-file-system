@@ -1,0 +1,14 @@
+{
+  "name": "sportswear-filesystem-backend",
+  "version": "1.0.0",
+  "description": "SportsWear Hub File System Demo",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}

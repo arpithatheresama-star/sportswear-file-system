@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Nike Running Shoes",
+    "category": "Footwear",
+    "price": 4999,
+    "quantity": 10
+  },
+  {
+    "id": 2,
+    "name": "Adidas Football Jersey",
+    "category": "Jersey",
+    "price": 2499,
+    "quantity": 15
+  },
+  {
+    "id": 3,
+    "name": "Puma Training Shorts",
+    "category": "Sportswear",
+    "price": 1499,
+    "quantity": 20
+  },
+  {
+    "id": 4,
+    "name": "Under Armour Sports T-Shirt",
+    "category": "Sportswear",
+    "price": 1999,
+    "quantity": 12
+  },
+  {
+    "name": "Nike running shoes",
+    "category": "footware",
+    "price": 5000,
+    "quantity": 4,
+    "id": 5
+  },
+  {
+    "name": "Yonex Badminton Racket",
+    "category": "Badminton",
+    "price": 2999,
+    "quantity": 8,
+    "id": 6
+  }
+]
